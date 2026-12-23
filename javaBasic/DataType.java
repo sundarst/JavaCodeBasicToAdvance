@@ -105,24 +105,29 @@ public final class OrderStatus {
 
 	
 Why enum is still better than doing this manually
-	Even though both approaches give you type safety (a method expecting OrderStatus won't accept a random String), using enum gives you major advantages:
-• 		Zero boilerplate: You write 6 lines instead of 25+ lines.
+	Even though both approaches give you type safety (a method expecting OrderStatus won't accept a random String), 
+		using enum gives you major advantages:
+• 	Zero boilerplate: You write 6 lines instead of 25+ lines.
 
 
-You call an enum without new because enum constants are already pre-created static objects, whereas a regular class requires new to create an object from scratch.
+You call an enum without new because enum constants are already pre-created static objects,
+	whereas a regular class requires new to create an object from scratch.
 Here is how Java handles them differently under the hood:
 
 1. Regular Class (new Student())
 
-A normal class is just a blueprint. When you run your program, no Student objects exist in memory until you explicitly build one using the new keyword.
+A normal class is just a blueprint. When you run your program, no Student objects exist in memory 
+	until you explicitly build one using the new keyword.
 • Memory: new Student() allocates fresh memory and runs the constructor.
 • Access: You use the object variable (student.num) to access its properties.
 
 2. Enum (Colour.RED)
 
-An enum represents a fixed set of constants. When Java loads the Colour enum, it automatically creates the RED, BLUE, and GREEN objects for you behind the scenes and marks them as public static final.
+An enum represents a fixed set of constants. When Java loads the Colour enum, it automatically 
+	creates the RED, BLUE, and GREEN objects for you behind the scenes and marks them as public static final.
 • No new allowed: Java blocks you from using new Colour() so nobody can create extra, unauthorized colors (like Colour.PURPLE).
-• Static access: Because RED is static, it belongs to the Colour type itself rather than an instance. You access it directly using the dot operator (Colour.RED), just like calling Math.PI.
+• Static access: Because RED is static, it belongs to the Colour type itself rather than an instance. You access it directly 
+	using the dot operator (Colour.RED), just like calling Math.PI.
 *
 
  * 
