@@ -124,6 +124,7 @@ An enum represents a fixed set of constants. When Java loads the Colour enum, it
 • No new allowed: Java blocks you from using new Colour() so nobody can create extra, unauthorized colors (like Colour.PURPLE).
 • Static access: Because RED is static, it belongs to the Colour type itself rather than an instance. You access it directly using the dot operator (Colour.RED), just like calling Math.PI.
 *
+Yes, you nailed it. You use an enum specifically when a field's possible values are a fixed, constant set that will never change at runtime.
 
  * 
  * 
