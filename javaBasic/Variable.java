@@ -23,6 +23,12 @@ public class Variable {
 		variable.stuDentails();
 		Variable variable1 = new Variable(20); 
 		variable1.stuDentails();
+
+		//variable.roll=111; //The final field Variable.roll cannot be assigned
+       //Variable variable = new Variable(10,20); //The constructor Variable(int, int) is undefined
+		
+		System.out.println("fees: "+Variable.fees);
+		System.out.println("fees: "+fees);
 	}
 
 }
