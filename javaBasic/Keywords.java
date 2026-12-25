@@ -6,6 +6,15 @@ public class Keywords {
 	String str="Welcome";
 	char c='s';
 	boolean found=false;
+
+	//	int new; //Syntax error on token "new", invalid VariableDeclarator
+//	int package; //Syntax error on token "package", invalid VariableDeclarator
+	
+//	 void package() //Syntax error on token "package", Identifier expected
+//	{
+//		
+//	}
+	
 	
 	
 	
@@ -42,7 +51,20 @@ public class Keywords {
  * ---> string 
  * ---> Boolean 
  * ---> character
- *
+ * What you listed are types of literals in Java, not keywords or data types.
+	A literal is the actual value written directly in your code.
+Five common types of literals
+---------------------------------------------------------------	
+Literal type	         Example	         Data type
+---------------------------------------------------------------
+Integer literal	          10, 555	           int
+Floating-point literal	  10.5, 10.5f	       double, float
+String literal	   "      Ravi", "root"	       String
+Boolean literal           true, false	       boolean
+Character literal	      'A', 'R'	           char
+---------------------------------------------------------------
+
+ 
  *--------------------------------------------------------------------------------------------------------
  *		keyword										Reserved Words
  * -------------------------------------------------------------------------------------------------------
